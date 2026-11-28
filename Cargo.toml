@@ -1,0 +1,15 @@
+[package]
+name = "totk-qol"
+version = "2.0.0"
+edition = "2021"
+description = "Lightweight modular QoL companion (TUI + Web UI + progress.sav Food Cloner) for TotK Recomp on Linux"
+
+[dependencies]
+crossterm = "0.28"
+ratatui = "0.29"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+strip = true
